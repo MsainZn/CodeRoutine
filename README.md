@@ -62,7 +62,7 @@ python3 --version
 **Step 2. Get the code.** Either clone the repository
 
 ```bash
-git clone https://github.com/msainzn/coderoutine.git
+git clone https://github.com/MsainZn/coderoutine.git
 cd coderoutine
 ```
 
