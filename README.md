@@ -9,7 +9,7 @@ It saves your progress in a local SQLite database.
 ## Contents
 
 1. [Requirements](#1-requirements)
-2. [Installation (macOS)](#2-installation)
+2. [Installation](#2-installation)
 3. [Running the app](#3-running-the-app)
 4. [How to use it (all menu options)](#4-how-to-use-it)
 5. [Predefined habits and example data](#5-predefined-habits-and-example-data)
